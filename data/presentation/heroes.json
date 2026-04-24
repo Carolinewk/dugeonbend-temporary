@@ -1,0 +1,12 @@
+[
+  {
+    "hero_id": "adventurer",
+    "name_align": "center",
+    "ultimate_icon": "assets/item-sword.png"
+  },
+  {
+    "hero_id": "gato_de_botas",
+    "name_align": "center",
+    "ultimate_icon": "assets/item-sword.png"
+  }
+]
